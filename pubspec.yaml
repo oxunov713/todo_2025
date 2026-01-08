@@ -1,0 +1,48 @@
+name: todo_2025
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  bloc: ^9.1.1
+  equatable: ^2.0.7
+  go_router: ^17.0.1
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+  path_provider: ^2.1.5
+  flutter_local_notifications: ^19.5.0
+  timezone: ^0.10.1
+  permission_handler: ^12.0.1
+  table_calendar: ^3.2.0
+  intl: ^0.20.2
+  google_fonts: ^6.3.3
+  flutter_animate: ^4.5.2
+  flutter_staggered_grid_view: ^0.7.0
+  uuid: ^4.5.2
+  shared_preferences: ^2.5.4
+  get_it: ^9.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^6.0.0
+  isar_generator: ^3.1.0+1
+  build_runner: ^2.4.13
+
+
+flutter:
+
+  uses-material-design: true
