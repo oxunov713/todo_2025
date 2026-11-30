@@ -1,5 +1,5 @@
 name: todo_2025
-description: "A new Flutter project."
+description: "Task board with folders and drag-and-drop kanban columns, stored locally with Isar."
 
 publish_to: 'none'
 
